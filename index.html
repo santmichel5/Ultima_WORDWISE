@@ -1,0 +1,426 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto - Alan Monroy</title>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+    <style>
+        /* Estilos adicionales para los derechos de autor */
+        .copyright-notice {
+            background-color: #f8f9fa;
+            border-left: 4px solid #007bff;
+            padding: 10px 15px;
+            margin: 15px 0;
+            border-radius: 4px;
+            font-size: 0.9rem;
+        }
+        
+        .copyright-notice i {
+            color: #007bff;
+            margin-right: 8px;
+        }
+        
+        .copyright-badge {
+            display: inline-block;
+            background-color: #e9ecef;
+            color: #495057;
+            padding: 3px 8px;
+            border-radius: 3px;
+            font-size: 0.8rem;
+            margin-left: 5px;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>WordWise</h1>
+        </header>
+        
+        <div class="tab-container">
+            <div class="tab-navigation">
+                <button class="tab-button active" data-tab="inicio">
+                    <i class="fas fa-home"></i> Inicio
+                </button>
+                <button class="tab-button" data-tab="tabla-contenidos">
+                    <i class="fas fa-list-alt"></i> Tabla de Contenidos
+                </button>
+                <button class="tab-button" data-tab="bordes-marca">
+                    <i class="fas fa-border-style"></i> Bordes y Marca de Agua
+                </button>
+                <button class="tab-button" data-tab="normas-apa">
+                    <i class="fas fa-book"></i> Normas APA
+                </button>
+                <button class="tab-button" data-tab="numeracion-paginas">
+                    <i class="fas fa-sort-numeric-up"></i> Numeración de Páginas
+                </button>
+                <button class="tab-button" data-tab="pestanas-word">
+                    <i class="fas fa-folder"></i> Pestañas en Word
+                </button>
+                <button class="tab-button" data-tab="textos-aleatorios">
+                    <i class="fas fa-text-height"></i> Textos Aleatorios
+                </button>
+            </div>
+            
+            <div class="tab-content active" id="inicio">
+                <h2 class="section-title">Bienvenido al Proyecto</h2>
+                <div class="welcome-content">
+                    <p>Este proyecto contiene diversas guías y tutoriales sobre el uso de Microsoft Word, enfocados en funcionalidades útiles, esta pagian esta enfocada en personas que carezcan de educación o que no allan usado antes la plataforma de word.</p>
+                    <p>Selecciona una pestaña en el menú superior para acceder a los diferentes temas disponibles.</p>
+                    
+                    <div class="copyright-notice">
+                        <i class="fas fa-copyright"></i>
+                        <strong>Aviso de derechos de autor:</strong> Todos los videos utilizados en este sitio son propiedad de <strong>colecio CIEM</strong> y se utilizan con fines educativos.
+                    </div>
+                    
+                    <div class="responsive-grid">
+                        <div class="card">
+                            <i class="fas fa-list-alt"></i>
+                            <h3>Tabla de Contenidos</h3>
+                            <p>Aprende a crear índices automáticos para organizar tus documentos.</p>
+                        </div>
+                        <div class="card">
+                            <i class="fas fa-border-style"></i>
+                            <h3>Bordes y Marca de Agua</h3>
+                            <p>Personaliza tus documentos con bordes y marcas de agua profesionales.</p>
+                        </div>
+                        <div class="card">
+                            <i class="fas fa-book"></i>
+                            <h3>Normas APA</h3>
+                            <p>Configura tu documento según los estándares académicos APA.</p>
+                        </div>
+                        <div class="card">
+                            <i class="fas fa-sort-numeric-up"></i>
+                            <h3>Numeración de Páginas</h3>
+                            <p>Aprende a numerar páginas de forma profesional y personalizada.</p>
+                        </div>
+                        <div class="card">
+                            <i class="fas fa-folder"></i>
+                            <h3>Pestañas en Word</h3>
+                            <p>Domina todas las herramientas disponibles en las pestañas de Word.</p>
+                        </div>
+                        <div class="card">
+                            <i class="fas fa-text-height"></i>
+                            <h3>Textos Aleatorios</h3>
+                            <p>Genera texto de relleno rápidamente para tus maquetaciones.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="tabla-contenidos">
+                <h2 class="section-title">Cómo Insertar una Tabla de Contenidos en Word</h2>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-info-circle"></i> Introducción</h3>
+                    <p>En esta página aprenderás cómo enumerar correctamente las páginas de un documento en Word.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-paint-brush"></i> Modificar el Estilo</h3>
+                    <p>Dirígete a la pestaña <b>Inicio</b> y en la caja de herramientas de estilos encontrarás lo que necesitas.</p>
+                    <img src="ffdsfafafadfadfadsfasdfdsa.png" alt="Caja de herramientas de estilos">
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-heading"></i> Seleccionar los Títulos</h3>
+                    <p>Para que la tabla de contenido se genere correctamente, es necesario seleccionar los títulos y aplicarles un estilo adecuado.</p>
+                    <p><b>Consejo:</b> Usa <span style="color:red;">rojo</span> para los títulos principales y <span style="color:blue;">azul</span> para los subtítulos. Esto ayuda a Word a identificarlos correctamente.</p>
+                    <img src="titulo.png" alt="Ejemplo de selección de títulos">
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-bookmark"></i> Ir a la Pestaña Referencias</h3>
+                    <p>Aquí encontrarás la herramienta necesaria para crear la tabla de contenido.</p>
+                    <img src="refe.png" alt="Pestaña referencias en Word">
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-table"></i> Herramienta de Tabla de Contenido</h3>
+                    <p>Dentro de la pestaña <b>Referencias</b>, selecciona la herramienta <b>Tabla de Contenido</b>. Se desplegará una lista con diferentes formatos, elige el que prefieras.</p>
+                    <img src="tablk.png" alt="Herramienta de tabla de contenido">
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-check-circle"></i> Resultado Final</h3>
+                    <p>Así lucirá tu tabla de contenidos en Word:</p>
+                    <iframe src="tablaconte.pdf" height="500"></iframe>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-video"></i> Video Referencial</h3>
+                    <div class="copyright-notice">
+                        <i class="fas fa-copyright"></i>
+                        <strong>Derechos de autor:</strong> Este video es propiedad de <strong>colecio CIEM</strong>.
+                    </div>
+                    <div class="button-container">
+                        <a href="https://youtu.be/fe7zovqgC_g" class="styled-button" target="_blank">
+                            <i class="fas fa-play-circle"></i> Ver Video
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="bordes-marca">
+                <h2 class="section-title">Cómo Poner Bordes y Marca de Agua en Word</h2>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-info-circle"></i> Introducción</h3>
+                    <p>En esta guía aprenderás a agregar bordes de página y marcas de agua en Microsoft Word.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-desktop"></i> Paso 1: Abrir Microsoft Word</h3>
+                    <p>Abre Microsoft Word en tu computadora y accede al documento en el que deseas trabajar.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-border-all"></i> Paso 2: Cómo Agregar Bordes de Página</h3>
+                    <p>Para añadir bordes, dirígete a la pestaña <b>Diseño</b> y selecciona la opción <b>Bordes de Página</b>.</p>
+                    <img src="dilelea.png" alt="Opción de bordes en Word">
+                    <p>Puedes elegir entre diferentes estilos y diseños para personalizar los bordes según la ocasión.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-tint"></i> Paso 3: Cómo Agregar una Marca de Agua</h3>
+                    <p>En la misma pestaña <b>Diseño</b>, encontrarás la opción <b>Marca de Agua</b>.</p>
+                    <img src="dileleaasd.png" alt="Opción de marca de agua en Word">
+                    <p>Puedes elegir entre marcas predeterminadas o personalizar una con texto o una imagen.</p>
+                    <img src="personalizado.png" alt="Configuración de marca de agua personalizada">
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-file-pdf"></i> Ejemplo en PDF</h3>
+                    <iframe src="bordes.pdf" height="500px"></iframe>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-video"></i> Video Explicativo</h3>
+                    <div class="copyright-notice">
+                        <i class="fas fa-copyright"></i>
+                        <strong>Derechos de autor:</strong> Este video es propiedad de <strong>colecio CIEM</strong>.
+                    </div>
+                    <div class="button-container">
+                        <a href="https://youtu.be/tDNigpCmKKk" class="styled-button" target="_blank">
+                            <i class="fas fa-play-circle"></i> Ver Video
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="normas-apa">
+                <h2 class="section-title">Normas APA: Lineamientos para Trabajos Formales</h2>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-question-circle"></i> ¿Qué son las Normas APA?</h3>
+                    <p>Las Normas APA son un conjunto de reglas utilizadas para la entrega y presentación de trabajos formales, garantizando uniformidad y profesionalismo.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-clipboard-list"></i> Instrucciones</h3>
+                    <ul>
+                        <li><b>Papel:</b> Tamaño carta.</li>
+                        <li><b>Fuente:</b> Arial o Times New Roman.</li>
+                        <li><b>Tamaño de letra:</b> 12.</li>
+                        <li><b>Interlineado:</b> 1.5.</li>
+                        <li><b>Alineación:</b> Centrado para títulos y justificado para el resto del contenido.</li>
+                        <li><b>Márgenes:</b> 2.5 cm en todos los lados.</li>
+                        <li><b>Sangría:</b> 5 espacios al inicio de cada párrafo.</li>
+                    </ul>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-file-alt"></i> Documento de Referencia</h3>
+                    <iframe src="nomapa.pdf" height="900px"></iframe>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-video"></i> Video Referencial</h3>
+                    <div class="copyright-notice">
+                        <i class="fas fa-copyright"></i>
+                        <strong>Derechos de autor:</strong> Este video es propiedad de <strong>colecio CIEM</strong>.
+                    </div>
+                    <div class="button-container">
+                        <a href="https://youtu.be/cjLgNb9IDrk" class="styled-button" target="_blank">
+                            <i class="fas fa-play-circle"></i> Ver Video
+                        </a>
+                    </div>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="numeracion-paginas">
+                <h2 class="section-title">Numeración de Páginas en Word</h2>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-info-circle"></i> Introducción</h3>
+                    <p>En esta guía, aprenderás cómo enumerar las páginas en Microsoft Word de manera correcta.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-file-pdf"></i> Archivos de Apoyo</h3>
+                    <iframe src="Numeración de páginas en Word.pdf" height="500px"></iframe>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-video"></i> Video Explicativo</h3>
+                    <div class="copyright-notice">
+                        <i class="fas fa-copyright"></i>
+                        <strong>Derechos de autor:</strong> Este video es propiedad de <strong>colecio CIEM</strong>.
+                    </div>
+                    <div class="button-container">
+                        <a href="https://youtu.be/j4J73fvLoug" class="styled-button" target="_blank">
+                            <i class="fas fa-play-circle"></i> Ver Video Explicativo
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-graduation-cap"></i> Guía Completa: Cómo Numerar Páginas en Word</h3>
+                    <p>Aprenderás a numerar páginas en Microsoft Word, incluso utilizando diferentes numeraciones en distintas secciones del documento.</p>
+                    
+                    <h4><i class="fas fa-desktop"></i> Paso 1: Abrir Word</h4>
+                    <p>Inicia Microsoft Word y abre el documento en el que deseas agregar la numeración.</p>
+                    
+                    <h4><i class="fas fa-map-marker-alt"></i> Paso 2: Ubicación de la Numeración</h4>
+                    <p>Colócate en la página o apartado donde deseas comenzar una nueva numeración.</p>
+                    
+                    <h4><i class="fas fa-cut"></i> Paso 3: Insertar un Salto de Sección</h4>
+                    <p>Ve a la pestaña <b>Disposición</b> y selecciona <b>Salto de Página → Página siguiente</b> para dividir el documento en secciones.</p>
+                    
+                    <h4><i class="fas fa-sort-numeric-up"></i> Paso 4: Agregar Numeración</h4>
+                    <p>Dirígete a la pestaña <b>Insertar</b>, selecciona <b>Número de Página</b> y elige la posición deseada (encabezado o pie de página).</p>
+                    
+                    <h4><i class="fas fa-exclamation-triangle"></i> Nota Importante</h4>
+                    <p>Si la numeración es igual en todas las secciones, desvincula el pie de página o encabezado haciendo clic en <b>Vincular al anterior</b> para desactivarlo.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-file-alt"></i> Documento de Referencia</h3>
+                    <iframe src="Colegio técnico empresaria integral superior de los altos.pdf" height="600px"></iframe>
+                </div>
+            </div>
+            
+            <div class="tab-content" id="pestanas-word">
+                <h2 class="section-title">Guía Completa sobre Pestañas en Word</h2>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-info-circle"></i> Introducción</h3>
+                    <p>En esta guía aprenderás a utilizar las diferentes pestañas de Microsoft Word y sus herramientas más importantes.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-desktop"></i> Paso 1: Abrir Microsoft Word</h3>
+                    <p>Inicia Microsoft Word desde tu computadora para comenzar a trabajar con documentos.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-file"></i> Paso 2: Crear un Nuevo Documento</h3>
+                    <p>Para comenzar, abre un nuevo documento en blanco o selecciona una plantilla prediseñada.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-folder-open"></i> Pestañas Principales en Word</h3>
+                    <p>Al ingresar a Word, encontrarás una serie de pestañas con herramientas esenciales para la edición de textos. A continuación, explicaremos las más importantes.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-home"></i> Pestaña Inicio</h3>
+                    <p>Esta pestaña es una de las más utilizadas, ya que contiene herramientas clave para la edición de textos.</p>
+                    <img src="Captura de pantalla 2025-02-07 075814.png" alt="Pestaña Inicio en Word">
+                    <ul>
+                        <li><b>Portapapeles:</b> herramientas como copiar, cortar y pegar.</li>
+                        <img src="Captura de pantalla 2025-02-07 075700.png" alt="Herramientas de portapapeles">
+                        
+                        <li><b>Fuente:</b> opciones para cambiar el tipo, tamaño y color de letra.</li>
+                        <img src="fuente.png" alt="Opciones de fuente">
+                        
+                        <li><b>Párrafo:</b> alineación, normas APA, interlineado y sangría.</li>
+                        <img src="Captura de pantalla 2025-02-07 080520.png" alt="Opciones de párrafo">
+                        
+                        <li><b>Estilos:</b> permite aplicar estilos a títulos y subtítulos.</li>
+                        <img src="estilo.png" alt="Opciones de estilos">
+                    </ul>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-plus-circle"></i> Pestaña Insertar</h3>
+                    <p>Contiene funciones clave para enriquecer tu documento con elementos visuales y estructurales.</p>
+                    <img src="insertar .png" alt="Pestaña Insertar en Word">
+                    <ul>
+                        <li><b>Páginas:</b> opciones para agregar portadas, páginas en blanco y saltos de página.</li>
+                        <img src="insertar 2.png" alt="Opciones de páginas">
+                        
+                        <li><b>Tablas:</b> permite insertar tablas para organizar información.</li>
+                        <img src="insertar 3.png" alt="Opciones de tablas">
+                        
+                        <li><b>Ilustraciones:</b> herramientas para insertar imágenes, formas y gráficos.</li>
+                        <img src="insertar 4.png" alt="Opciones de ilustraciones">
+                        
+                        <li><b>Encabezado y Pie de Página:</b> opciones para agregar numeración y encabezados personalizados.</li>
+                        <img src="insertanso.png" alt="Opciones de encabezado y pie de página">
+                    </ul>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-video"></i> Video Explicativo</h3>
+                    <div class="copyright-notice">
+                        <i class="fas fa-copyright"></i>
+                        <strong>Derechos de autor:</strong> Este video es propiedad de <strong>colecio CIEM</strong>.
+                    </div>
+                    <div class="button-container">
+                        <a href="https://youtu.be/b6lWVTd40fw" class="styled-button" target="_blank">
+                            <i class="fas fa-play-circle"></i> Ver Video Explicativo
+                        </a>
+                    </div>
+                </div>
+            </div>
+             
+            <div class="tab-content" id="textos-aleatorios">
+                <h2 class="section-title">Cómo Insertar Textos Aleatorios en Word</h2>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-info-circle"></i> Introducción</h3>
+                    <p>En esta guía, aprenderás a generar textos aleatorios en Microsoft Word de manera sencilla y rápida.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-desktop"></i> Paso 1: Abrir Microsoft Word</h3>
+                    <p>Para comenzar, abre Microsoft Word en tu computadora.</p>
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-code"></i> Paso 2: Fórmulas para Generar Textos Aleatorios</h3>
+                    <p>Word permite generar textos aleatorios usando dos fórmulas según tus necesidades:</p>
+                    <ul>
+                        <li><b><code>=rand(3,4)</code></b>: Inserta párrafos de texto aleatorio.</li>
+                        <li><b><code>=rand.old(5,6)</code></b>: Inserta textos en formato clásico.</li>
+                    </ul>
+                    <p>Para que la fórmula funcione, escríbela y presiona la tecla <b>Enter</b>. Asegúrate de verificar la sintaxis para evitar errores.</p>
+                    <img src="Captura de pantalla 2025-01-30 130407.png" alt="Ejemplo de texto aleatorio en Word">
+                </div>
+                
+                <div class="content-section">
+                    <h3><i class="fas fa-video"></i> Video Explicativo</h3>
+                    <div class="copyright-notice">
+                        <i class="fas fa-copyright"></i>
+                        <strong>Derechos de autor:</strong> Este video es propiedad de <strong>colecio CIEM</strong>.
+                    </div>
+                    <div class="button-container">
+                        <a href="https://youtu.be/9gNsnbZDvYs" class="styled-button" target="_blank">
+                            <i class="fas fa-play-circle"></i> Ver video explicativo
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+        <footer>
+            <p>&copy; 2025 Alan Monroy - 3ro Básico - CTEISA | Todos los videos son propiedad de <strong>colecio CIEM</strong></p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
